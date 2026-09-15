@@ -10,7 +10,9 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "paths": {}
+    "paths": {
+      "@receptus/tokens": ["./packages/tokens/src/index.ts"]
+    }
   },
   "include": ["packages/*/src", "apps/mobile/App.tsx", "apps/mobile/app"]
 }
