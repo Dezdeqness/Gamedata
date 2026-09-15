@@ -1,0 +1,7 @@
+node_modules
+.expo
+dist
+*.hbc
+apps/*/ios
+apps/*/android
+pnpm-lock.yaml
