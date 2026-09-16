@@ -5,3 +5,4 @@ dist
 apps/*/ios
 apps/*/android
 pnpm-lock.yaml
+apps/*/expo-env.d.ts

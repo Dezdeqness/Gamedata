@@ -8,6 +8,10 @@
     "@receptus/core": "workspace:*"
   },
   "peerDependencies": {
-    "expo-sqlite": "*"
+    "expo-sqlite": "*",
+    "expo-localization": "*"
+  },
+  "devDependencies": {
+    "expo-localization": "~57.0.2"
   }
 }

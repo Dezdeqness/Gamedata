@@ -1,0 +1,15 @@
+{
+  "app": { "tagline": "Готовим по шагам" },
+  "recipes": {
+    "title": "Рецепты",
+    "count_one": "{{count}} рецепт",
+    "count_few": "{{count}} рецепта",
+    "count_many": "{{count}} рецептов"
+  },
+  "tabs": {
+    "recipes": "Рецепты",
+    "favorites": "Избранное",
+    "shopping": "Покупки",
+    "create": "Свой"
+  }
+}

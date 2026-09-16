@@ -13,7 +13,8 @@
     "paths": {
       "@receptus/tokens": ["./packages/tokens/src/index.ts"],
       "@receptus/core": ["./packages/core/src/index.ts"],
-      "@receptus/platform": ["./packages/platform/src/index.ts"]
+      "@receptus/platform": ["./packages/platform/src/index.ts"],
+      "@receptus/i18n": ["./packages/i18n/src/index.ts"]
     }
   },
   "include": ["packages/*/src", "apps/mobile/App.tsx", "apps/mobile/app"]

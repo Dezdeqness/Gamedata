@@ -1,0 +1,14 @@
+{
+  "app": { "tagline": "Cook step by step" },
+  "recipes": {
+    "title": "Recipes",
+    "count_one": "{{count}} recipe",
+    "count_other": "{{count}} recipes"
+  },
+  "tabs": {
+    "recipes": "Recipes",
+    "favorites": "Favorites",
+    "shopping": "Shopping",
+    "create": "Yours"
+  }
+}
