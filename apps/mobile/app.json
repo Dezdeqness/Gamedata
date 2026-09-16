@@ -21,6 +21,8 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": ["expo-sqlite"]
+    "scheme": "receptus",
+    "plugins": ["expo-sqlite", "expo-router"],
+    "experiments": { "typedRoutes": true }
   }
 }
