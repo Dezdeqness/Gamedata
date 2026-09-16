@@ -1,4 +1,4 @@
-import { palette, space, radius, fontSize, fontWeight } from './primitives';
+import { palette, space, radius, fontSize, iconSize, fontWeight } from './primitives';
 import type { ColorScheme, Theme, ThemeScales } from './types';
 
 const scales: ThemeScales = {
@@ -21,6 +21,10 @@ const scales: ThemeScales = {
   fontSizeLg: fontSize.lg,
   fontSizeXl: fontSize.xl,
   fontSizeXxl: fontSize.xxl,
+
+  iconSizeSm: iconSize.sm,
+  iconSizeMd: iconSize.md,
+  iconSizeLg: iconSize.lg,
 
   fontWeightRegular: fontWeight.regular,
   fontWeightMedium: fontWeight.medium,

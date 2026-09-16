@@ -38,6 +38,10 @@ export interface ThemeScales {
   fontSizeXl: number;
   fontSizeXxl: number;
 
+  iconSizeSm: number;
+  iconSizeMd: number;
+  iconSizeLg: number;
+
   fontWeightRegular: FontWeight;
   fontWeightMedium: FontWeight;
   fontWeightSemibold: FontWeight;
