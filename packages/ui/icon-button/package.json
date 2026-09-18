@@ -1,0 +1,16 @@
+{
+  "name": "@receptus/icon-button",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "@receptus/tokens": "workspace:*",
+    "@receptus/theme": "workspace:*",
+    "@receptus/icon": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

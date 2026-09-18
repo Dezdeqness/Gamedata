@@ -14,8 +14,13 @@
       "@receptus/tokens": ["./packages/tokens/src/index.ts"],
       "@receptus/core": ["./packages/core/src/index.ts"],
       "@receptus/platform": ["./packages/platform/src/index.ts"],
-      "@receptus/i18n": ["./packages/i18n/src/index.ts"]
+      "@receptus/i18n": ["./packages/i18n/src/index.ts"],
+      "@receptus/theme": ["./packages/ui/theme/src/index.tsx"],
+      "@receptus/text": ["./packages/ui/text/src/index.tsx"],
+      "@receptus/icon": ["./packages/ui/icon/src/index.tsx"],
+      "@receptus/button": ["./packages/ui/button/src/index.tsx"],
+      "@receptus/icon-button": ["./packages/ui/icon-button/src/index.tsx"]
     }
   },
-  "include": ["packages/*/src", "apps/mobile/App.tsx", "apps/mobile/app"]
+  "include": ["packages/*/src", "packages/ui/*/src", "apps/mobile/App.tsx", "apps/mobile/app"]
 }
