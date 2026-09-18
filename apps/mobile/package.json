@@ -9,6 +9,7 @@
     "@receptus/icon": "workspace:*",
     "@receptus/icon-button": "workspace:*",
     "@receptus/platform": "workspace:*",
+    "@receptus/settings": "workspace:*",
     "@receptus/text": "workspace:*",
     "@receptus/theme": "workspace:*",
     "@receptus/tokens": "workspace:*",

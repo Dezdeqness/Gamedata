@@ -15,6 +15,8 @@
       "@receptus/core": ["./packages/core/src/index.ts"],
       "@receptus/platform": ["./packages/platform/src/index.ts"],
       "@receptus/i18n": ["./packages/i18n/src/index.ts"],
+      "@receptus/store": ["./packages/store/src/index.ts"],
+      "@receptus/settings": ["./packages/settings/src/index.ts"],
       "@receptus/theme": ["./packages/ui/theme/src/index.tsx"],
       "@receptus/text": ["./packages/ui/text/src/index.tsx"],
       "@receptus/icon": ["./packages/ui/icon/src/index.tsx"],
@@ -22,5 +24,5 @@
       "@receptus/icon-button": ["./packages/ui/icon-button/src/index.tsx"]
     }
   },
-  "include": ["packages/*/src", "packages/ui/*/src", "apps/mobile/App.tsx", "apps/mobile/app"]
+  "include": ["packages/*/src", "packages/ui/*/src", "apps/mobile/app", "apps/mobile/stores.ts"]
 }
