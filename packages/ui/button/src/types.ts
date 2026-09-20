@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import type { StyleProp, ViewStyle, TextStyle, PressableProps } from 'react-native';
-import type { IconName } from '@receptus/icon';
+import type { IconName } from '@gamedata/icon';
 
 export type ButtonVariant = 'primary' | 'ghost' | 'plain';
 export type ButtonSize = 'sm' | 'md' | 'lg';

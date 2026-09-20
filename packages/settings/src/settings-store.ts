@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { createPersistStorage } from '@receptus/store';
-import type { KeyValueStorage } from '@receptus/core';
+import { createPersistStorage } from '@gamedata/store';
+import type { KeyValueStorage } from '@gamedata/core';
 import type { SettingsState, PersistedSettings } from './types';
 
 export function createSettingsStore(storage: KeyValueStorage) {

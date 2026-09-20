@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Text as RNText, type TextStyle } from 'react-native';
-import { useTheme, resolveColor } from '@receptus/theme';
+import { useTheme, resolveColor } from '@gamedata/theme';
 import type { TextProps } from './types';
 import { createStyles } from './styles';
 

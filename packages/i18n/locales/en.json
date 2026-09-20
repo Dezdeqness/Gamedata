@@ -1,14 +1,14 @@
 {
-  "app": { "tagline": "Cook step by step" },
-  "recipes": {
-    "title": "Recipes",
-    "count_one": "{{count}} recipe",
-    "count_other": "{{count}} recipes"
+  "app": { "tagline": "Every game in your pocket" },
+  "games": {
+    "title": "Discover",
+    "count_one": "{{count}} game",
+    "count_other": "{{count}} games"
   },
   "tabs": {
-    "recipes": "Recipes",
-    "favorites": "Favorites",
-    "shopping": "Shopping",
-    "create": "Yours"
+    "discover": "Discover",
+    "search": "Search",
+    "collection": "Collection",
+    "profile": "Profile"
   }
 }

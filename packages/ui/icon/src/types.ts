@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import type { StyleProp, TextStyle } from 'react-native';
-import type { ColorRole, IconSize } from '@receptus/theme';
+import type { ColorRole, IconSize } from '@gamedata/theme';
 
 export type IconName = keyof typeof Ionicons.glyphMap;
 

@@ -1,5 +1,5 @@
 import { StyleSheet, type TextStyle } from 'react-native';
-import type { Theme } from '@receptus/tokens';
+import { fontFamily, type Theme } from '@gamedata/tokens';
 import type { TextVariant } from './types';
 
 export const createStyles = (theme: Theme) =>

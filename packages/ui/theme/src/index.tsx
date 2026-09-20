@@ -1,6 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react';
 import { useColorScheme } from 'react-native';
-import { lightTheme, resolveTheme, type Theme, type ColorScheme } from '@receptus/tokens';
+import { lightTheme, resolveTheme, type Theme, type ColorScheme } from '@gamedata/tokens';
 
 const ThemeContext = createContext<Theme>(lightTheme);
 

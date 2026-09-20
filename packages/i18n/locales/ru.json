@@ -1,15 +1,15 @@
 {
-  "app": { "tagline": "Готовим по шагам" },
-  "recipes": {
-    "title": "Рецепты",
-    "count_one": "{{count}} рецепт",
-    "count_few": "{{count}} рецепта",
-    "count_many": "{{count}} рецептов"
+  "app": { "tagline": "Вся база игр в кармане" },
+  "games": {
+    "title": "Открывай",
+    "count_one": "{{count}} игра",
+    "count_few": "{{count}} игры",
+    "count_many": "{{count}} игр"
   },
   "tabs": {
-    "recipes": "Рецепты",
-    "favorites": "Избранное",
-    "shopping": "Покупки",
-    "create": "Свой"
+    "discover": "Открывай",
+    "search": "Поиск",
+    "collection": "Коллекция",
+    "profile": "Профиль"
   }
 }

@@ -1,5 +1,5 @@
 import { StyleSheet, type ViewStyle } from 'react-native';
-import type { Theme } from '@receptus/tokens';
+import type { Theme } from '@gamedata/tokens';
 import type { ButtonSize, ButtonVariant } from './types';
 
 interface SizeConfig {

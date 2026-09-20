@@ -1,5 +1,5 @@
 import { Storage } from 'expo-sqlite/kv-store';
-import type { KeyValueStorage } from '@receptus/core';
+import type { KeyValueStorage } from '@gamedata/core';
 
 export function createStorage(): KeyValueStorage {
   return {

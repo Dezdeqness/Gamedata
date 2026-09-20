@@ -1,6 +1,6 @@
 import type { TextProps as RNTextProps, TextStyle } from 'react-native';
-import type { FontWeight } from '@receptus/tokens';
-import type { ColorRole } from '@receptus/theme';
+import type { FontWeight } from '@gamedata/tokens';
+import type { ColorRole } from '@gamedata/theme';
 
 export type TextVariant = 'title' | 'heading' | 'body' | 'caption' | 'label';
 

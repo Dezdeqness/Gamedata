@@ -1,5 +1,5 @@
 {
-  "name": "@receptus/i18n",
+  "name": "@gamedata/i18n",
   "version": "1.0.0",
   "private": true,
   "main": "src/index.ts",

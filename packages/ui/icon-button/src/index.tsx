@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { Pressable } from 'react-native';
-import { useTheme } from '@receptus/theme';
-import { Icon } from '@receptus/icon';
+import { useTheme } from '@gamedata/theme';
+import { Icon } from '@gamedata/icon';
 import type { IconButtonProps } from './types';
 import { createStyles, variantPreset } from './styles';
 

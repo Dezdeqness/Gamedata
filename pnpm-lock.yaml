@@ -253,31 +253,37 @@ importers:
       '@expo/vector-icons':
         specifier: ^15.1.1
         version: 15.1.1(expo-font@57.0.4)(react-native@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)
-      '@receptus/button':
+      '@gamedata/button':
         specifier: workspace:*
         version: link:../../packages/ui/button
-      '@receptus/i18n':
+      '@gamedata/card':
+        specifier: workspace:*
+        version: link:../../packages/ui/card
+      '@gamedata/i18n':
         specifier: workspace:*
         version: link:../../packages/i18n
-      '@receptus/icon':
+      '@gamedata/icon':
         specifier: workspace:*
         version: link:../../packages/ui/icon
-      '@receptus/icon-button':
+      '@gamedata/icon-button':
         specifier: workspace:*
         version: link:../../packages/ui/icon-button
       '@receptus/platform':
         specifier: workspace:*
         version: link:../../packages/platform
-      '@receptus/settings':
+      '@gamedata/settings':
         specifier: workspace:*
         version: link:../../packages/settings
-      '@receptus/text':
+      '@gamedata/text':
         specifier: workspace:*
         version: link:../../packages/ui/text
-      '@receptus/theme':
+      '@gamedata/theme':
         specifier: workspace:*
         version: link:../../packages/ui/theme
-      '@receptus/tokens':
+      '@gamedata/tile':
+        specifier: workspace:*
+        version: link:../../packages/ui/tile
+      '@gamedata/tokens':
         specifier: workspace:*
         version: link:../../packages/tokens
       expo:
@@ -334,7 +340,7 @@ importers:
 
   packages/platform:
     dependencies:
-      '@receptus/core':
+      '@gamedata/core':
         specifier: workspace:*
         version: link:../core
       expo-sqlite:
@@ -347,10 +353,10 @@ importers:
 
   packages/settings:
     dependencies:
-      '@receptus/core':
+      '@gamedata/core':
         specifier: workspace:*
         version: link:../core
-      '@receptus/store':
+      '@gamedata/store':
         specifier: workspace:*
         version: link:../store
       react:
@@ -362,7 +368,7 @@ importers:
 
   packages/store:
     dependencies:
-      '@receptus/core':
+      '@gamedata/core':
         specifier: workspace:*
         version: link:../core
       react:
@@ -376,16 +382,16 @@ importers:
 
   packages/ui/button:
     dependencies:
-      '@receptus/icon':
+      '@gamedata/icon':
         specifier: workspace:*
         version: link:../icon
-      '@receptus/text':
+      '@gamedata/text':
         specifier: workspace:*
         version: link:../text
       '@receptus/theme':
         specifier: workspace:*
         version: link:../theme
-      '@receptus/tokens':
+      '@gamedata/tokens':
         specifier: workspace:*
         version: link:../../tokens
       react:
@@ -400,10 +406,10 @@ importers:
       '@expo/vector-icons':
         specifier: '*'
         version: 15.1.1(expo-font@57.0.4)(react-native@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)
-      '@receptus/theme':
+      '@gamedata/theme':
         specifier: workspace:*
         version: link:../theme
-      '@receptus/tokens':
+      '@gamedata/tokens':
         specifier: workspace:*
         version: link:../../tokens
       react:
@@ -415,10 +421,10 @@ importers:
 
   packages/ui/icon-button:
     dependencies:
-      '@receptus/icon':
+      '@gamedata/icon':
         specifier: workspace:*
         version: link:../icon
-      '@receptus/theme':
+      '@gamedata/theme':
         specifier: workspace:*
         version: link:../theme
       '@receptus/tokens':
@@ -433,10 +439,10 @@ importers:
 
   packages/ui/text:
     dependencies:
-      '@receptus/theme':
+      '@gamedata/theme':
         specifier: workspace:*
         version: link:../theme
-      '@receptus/tokens':
+      '@gamedata/tokens':
         specifier: workspace:*
         version: link:../../tokens
       react:
@@ -448,7 +454,28 @@ importers:
 
   packages/ui/theme:
     dependencies:
-      '@receptus/tokens':
+      '@gamedata/tokens':
+        specifier: workspace:*
+        version: link:../../tokens
+      react:
+        specifier: '*'
+        version: 19.2.3
+      react-native:
+        specifier: '*'
+        version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
+
+  packages/ui/tile:
+    dependencies:
+      '@gamedata/icon':
+        specifier: workspace:*
+        version: link:../icon
+      '@gamedata/text':
+        specifier: workspace:*
+        version: link:../text
+      '@gamedata/theme':
+        specifier: workspace:*
+        version: link:../theme
+      '@gamedata/tokens':
         specifier: workspace:*
         version: link:../../tokens
       react:

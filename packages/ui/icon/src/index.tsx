@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import { useTheme, resolveColor, resolveIconSize } from '@receptus/theme';
+import { useTheme, resolveColor, resolveIconSize } from '@gamedata/theme';
 import type { IconProps } from './types';
 
 export * from './types';

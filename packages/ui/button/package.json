@@ -1,14 +1,14 @@
 {
-  "name": "@receptus/button",
+  "name": "@gamedata/button",
   "version": "1.0.0",
   "private": true,
   "main": "src/index.tsx",
   "types": "src/index.tsx",
   "dependencies": {
-    "@receptus/tokens": "workspace:*",
-    "@receptus/theme": "workspace:*",
-    "@receptus/text": "workspace:*",
-    "@receptus/icon": "workspace:*"
+    "@gamedata/tokens": "workspace:*",
+    "@gamedata/theme": "workspace:*",
+    "@gamedata/text": "workspace:*",
+    "@gamedata/icon": "workspace:*"
   },
   "peerDependencies": {
     "react": "*",

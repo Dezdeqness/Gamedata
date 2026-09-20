@@ -1,6 +1,6 @@
 import { StyleSheet, type ViewStyle } from 'react-native';
-import type { Theme } from '@receptus/tokens';
-import type { ColorRole } from '@receptus/theme';
+import type { Theme } from '@gamedata/tokens';
+import type { ColorRole } from '@gamedata/theme';
 import type { IconButtonVariant } from './types';
 
 export const variantPreset = (

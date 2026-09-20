@@ -1,11 +1,11 @@
 {
-  "name": "@receptus/theme",
+  "name": "@gamedata/theme",
   "version": "1.0.0",
   "private": true,
   "main": "src/index.tsx",
   "types": "src/index.tsx",
   "dependencies": {
-    "@receptus/tokens": "workspace:*"
+    "@gamedata/tokens": "workspace:*"
   },
   "peerDependencies": {
     "react": "*",

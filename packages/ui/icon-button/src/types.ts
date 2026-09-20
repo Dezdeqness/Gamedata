@@ -1,6 +1,6 @@
 import type { StyleProp, ViewStyle, PressableProps } from 'react-native';
-import type { IconName } from '@receptus/icon';
-import type { ColorRole, IconSize } from '@receptus/theme';
+import type { IconName } from '@gamedata/icon';
+import type { ColorRole, IconSize } from '@gamedata/theme';
 
 export type IconButtonVariant = 'plain' | 'surface' | 'accent';
 
