@@ -79,3 +79,5 @@ dist/
 *.tsbuildinfo
 apps/*/ios/
 apps/*/android/
+
+.env
