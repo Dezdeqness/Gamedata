@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "Gamedata",
+    "slug": "gamedata",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -21,8 +21,14 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "scheme": "receptus",
-    "plugins": ["expo-sqlite", "expo-router", "expo-localization"],
+    "scheme": "gamedata",
+    "plugins": [
+      "expo-sqlite",
+      "expo-router",
+      "expo-localization",
+      "expo-font",
+      "expo-splash-screen"
+    ],
     "experiments": {
       "typedRoutes": true
     }

@@ -1,0 +1,15 @@
+{
+  "name": "@gamedata/input",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "@gamedata/tokens": "workspace:*",
+    "@gamedata/theme": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

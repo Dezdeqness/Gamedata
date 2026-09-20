@@ -2,7 +2,7 @@ import type { TextProps as RNTextProps, TextStyle } from 'react-native';
 import type { FontWeight } from '@gamedata/tokens';
 import type { ColorRole } from '@gamedata/theme';
 
-export type TextVariant = 'title' | 'heading' | 'body' | 'caption' | 'label';
+export type TextVariant = 'h1' | 'h2' | 'h3' | 'body' | 'bodySmall' | 'caption' | 'label';
 
 export interface TextProps extends RNTextProps {
   variant?: TextVariant;
