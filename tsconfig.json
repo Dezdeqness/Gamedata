@@ -17,6 +17,7 @@
       "@gamedata/i18n": ["./packages/i18n/src/index.ts"],
       "@gamedata/store": ["./packages/store/src/index.ts"],
       "@gamedata/settings": ["./packages/settings/src/index.ts"],
+      "@gamedata/test-utils": ["./packages/test-utils/src/index.tsx"],
       "@gamedata/theme": ["./packages/ui/theme/src/index.tsx"],
       "@gamedata/text": ["./packages/ui/text/src/index.tsx"],
       "@gamedata/icon": ["./packages/ui/icon/src/index.tsx"],
@@ -28,5 +29,11 @@
       "@gamedata/tile": ["./packages/ui/tile/src/index.tsx"]
     }
   },
-  "include": ["packages/*/src", "packages/ui/*/src", "apps/mobile/app", "apps/mobile/stores.ts"]
+  "include": [
+    "packages/*/src",
+    "packages/ui/*/src",
+    "apps/mobile/app",
+    "apps/mobile/stores.ts",
+    "node_modules/.pnpm/@types+jest@30.0.0/node_modules/@types/jest/index.d.ts"
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "name": "@gamedata/test-utils",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "@gamedata/theme": "workspace:*",
+    "@gamedata/tokens": "workspace:*"
+  },
+  "peerDependencies": {
+    "@testing-library/react-native": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

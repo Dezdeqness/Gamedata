@@ -3,6 +3,7 @@ packages:
   - 'packages/*'
   - 'packages/ui/*'
 allowBuilds:
+  '@parcel/watcher': false
   esbuild: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
