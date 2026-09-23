@@ -1,13 +1,16 @@
 /* eslint-disable */
 // Scaffolds a new workspace package: package.json, an empty src/index entry,
 // a src/__tests__ folder, and the tsconfig path alias. Usage:
-//   node scripts/create-package.js <name> [--ui]
-//   pnpm new:package <name> [--ui]
+//   node scripts/create-package.js <path> [--tsx]
+//   pnpm new:package <path> [--tsx]
 //
-// <name> is kebab-case (e.g. game-card). Without --ui the package goes under
-// packages/<name> (index.ts); with --ui under packages/ui/<name> (index.tsx).
-// The Jest moduleNameMapper needs no edit (ui packages are auto-discovered,
-// other packages match the generic @gamedata/* → packages/*/src rule).
+// <path> is a kebab-case path; the LAST segment is the package name, the rest
+// is the folder under packages/. Examples:
+//   games              → packages/games            (@gamedata/games)
+//   ui/game-card       → packages/ui/game-card     (@gamedata/game-card)
+//   utils/core/secrets → packages/utils/core/secrets (@gamedata/secrets)
+// --tsx makes the entry index.tsx (default index.ts).
+// Jest and tsconfig pick any folder up automatically.
 
 const fs = require('fs');
 const path = require('path');
@@ -18,23 +21,35 @@ const green = (text) => `\x1b[32m${text}\x1b[0m`;
 const red = (text) => `\x1b[31m${text}\x1b[0m`;
 const dim = (text) => `\x1b[2m${text}\x1b[0m`;
 
-const args = process.argv.slice(2);
-const isUi = args.includes('--ui');
-const name = args.find((arg) => !arg.startsWith('--'));
+let target;
+let tsx = false;
+for (const arg of process.argv.slice(2)) {
+  switch (arg) {
+    case '--tsx':
+      tsx = true;
+      break;
+    default:
+      if (!arg.startsWith('--') && !target) target = arg;
+  }
+}
 
-if (!name) {
-  console.error(red('✗ add a package name, e.g. `pnpm new:package game-card --ui`'));
+if (!target) {
+  console.error(red('✗ add a package path, e.g. `pnpm new:package ui/game-card --tsx`'));
   process.exit(1);
 }
-if (!/^[a-z][a-z0-9-]*$/.test(name)) {
-  console.error(red(`✗ invalid name "${name}" — use kebab-case (a-z, 0-9, dashes).`));
+
+const segments = target.split('/').filter(Boolean);
+const name = segments[segments.length - 1];
+
+if (!segments.every((segment) => /^[a-z][a-z0-9-]*$/.test(segment))) {
+  console.error(red(`✗ invalid path "${target}" — use kebab-case segments (a-z, 0-9, dashes).`));
   process.exit(1);
 }
 
-const pkgDir = isUi ? path.join(root, 'packages/ui', name) : path.join(root, 'packages', name);
+const pkgDir = path.join(root, 'packages', ...segments);
 const srcDir = path.join(pkgDir, 'src');
 const testsDir = path.join(srcDir, '__tests__');
-const ext = isUi ? 'tsx' : 'ts';
+const ext = tsx ? 'tsx' : 'ts';
 const relEntry = path
   .relative(root, path.join(srcDir, `index.${ext}`))
   .split(path.sep)

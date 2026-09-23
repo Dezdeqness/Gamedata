@@ -30,8 +30,7 @@
     }
   },
   "include": [
-    "packages/*/src",
-    "packages/ui/*/src",
+    "packages/**/src",
     "apps/mobile/app",
     "apps/mobile/stores.ts",
     "node_modules/.pnpm/@types+jest@30.0.0/node_modules/@types/jest/index.d.ts"
