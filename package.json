@@ -12,6 +12,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "prepare": "husky",
+    "new:package": "node scripts/create-package.js",
     "test": "jest",
     "test:watch": "jest --watch"
   },
