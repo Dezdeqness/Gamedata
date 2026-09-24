@@ -1616,7 +1616,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `PersonSingle`
      */
     creatorsRead: (
-      { id, id }: CreatorsReadParams,
+      { id }: CreatorsReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<PersonSingle, any>({
@@ -1966,7 +1966,7 @@ export class Api<SecurityDataType extends unknown> {
      * @request GET:/games/{id}
      * @response `200` `GameSingle`
      */
-    gamesRead: ({ id, id }: GamesReadParams, params: RequestParams = {}) =>
+    gamesRead: ({ id }: GamesReadParams, params: RequestParams = {}) =>
       this.http.request<GameSingle, any>({
         path: `/games/${id}`,
         method: "GET",
@@ -1984,7 +1984,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `ParentAchievement`
      */
     gamesAchievementsRead: (
-      { id, id }: GamesAchievementsReadParams,
+      { id }: GamesAchievementsReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<ParentAchievement, any>({
@@ -2004,7 +2004,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `Movie`
      */
     gamesMoviesRead: (
-      { id, id }: GamesMoviesReadParams,
+      { id }: GamesMoviesReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<Movie, any>({
@@ -2024,7 +2024,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `Reddit`
      */
     gamesRedditRead: (
-      { id, id }: GamesRedditReadParams,
+      { id }: GamesRedditReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<Reddit, any>({
@@ -2044,7 +2044,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `GameSingle`
      */
     gamesSuggestedRead: (
-      { id, id }: GamesSuggestedReadParams,
+      { id }: GamesSuggestedReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<GameSingle, any>({
@@ -2064,7 +2064,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `Twitch`
      */
     gamesTwitchRead: (
-      { id, id }: GamesTwitchReadParams,
+      { id }: GamesTwitchReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<Twitch, any>({
@@ -2084,7 +2084,7 @@ export class Api<SecurityDataType extends unknown> {
      * @response `200` `Youtube`
      */
     gamesYoutubeRead: (
-      { id, id }: GamesYoutubeReadParams,
+      { id }: GamesYoutubeReadParams,
       params: RequestParams = {},
     ) =>
       this.http.request<Youtube, any>({

@@ -3,6 +3,7 @@
 // Run: pnpm --filter @gamedata/api generate
 // Schema source: SWAGGER_URL from packages/api/.env.
 
+const fs = require('fs');
 const path = require('path');
 const dotenv = require('dotenv');
 const { generateApi } = require('swagger-typescript-api');
@@ -29,7 +30,12 @@ generateApi({
   generateResponses: true,
   extractRequestParams: true,
 })
-  .then(() => console.log(green(`✔ RAWG client generated from ${SWAGGER_URL}`)))
+  .then(() => {
+    const file = path.resolve(__dirname, '../src/generated/rawg.ts');
+    const patched = fs.readFileSync(file, 'utf8').replace(/\{ id, id \}/g, '{ id }');
+    fs.writeFileSync(file, patched);
+    console.log(green(`✔ RAWG client generated from ${SWAGGER_URL}`));
+  })
   .catch((error) => {
     console.error(red('× Codegen failed:'), error);
     process.exit(1);
