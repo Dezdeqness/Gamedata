@@ -1,8 +1,9 @@
 import { type ReactNode } from 'react';
-import { ActivityIndicator, View } from 'react-native';
+import { ActivityIndicator, Button, View } from 'react-native';
 import { useTheme } from '@gamedata/theme';
 import { Text } from '@gamedata/text';
 import type { AsyncResult } from '@gamedata/query';
+import { useTranslation } from '@gamedata/i18n';
 
 interface AsyncViewProps<T> {
   result: AsyncResult<T>;
@@ -21,7 +22,8 @@ function Centered({ children, padding }: { children: ReactNode; padding?: number
 
 export function AsyncView<T>({ result, children, loading, error }: AsyncViewProps<T>) {
   const theme = useTheme();
-  const { data, isError, isLoading, error: err } = result;
+  const { data, isError, isLoading, error: err, refetch } = result;
+  const { t } = useTranslation();
 
   if (data !== undefined) {
     return <>{children(data)}</>;
@@ -32,8 +34,9 @@ export function AsyncView<T>({ result, children, loading, error }: AsyncViewProp
       error?.(err) ?? (
         <Centered padding={theme.spacingXl}>
           <Text color={theme.colorDanger}>
-            {err instanceof Error ? err.message : 'Something went wrong'}
+            {err instanceof Error ? err.message : t('common.something_went_wrong')}
           </Text>
+          <Button title={t('common.retry')} onPress={() => refetch()} />
         </Centered>
       )
     );

@@ -1,0 +1,18 @@
+{
+  "name": "@gamedata/game",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@gamedata/api": "workspace:*",
+    "@gamedata/card": "workspace:*",
+    "@gamedata/icon": "workspace:*",
+    "@gamedata/text": "workspace:*",
+    "@gamedata/theme": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

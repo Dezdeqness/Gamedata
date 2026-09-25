@@ -11,5 +11,9 @@
     "search": "Поиск",
     "collection": "Коллекция",
     "profile": "Профиль"
+  },
+  "common": {
+    "retry": "Повторить",
+    "something_went_wrong": "Что-то пошло не так"
   }
 }

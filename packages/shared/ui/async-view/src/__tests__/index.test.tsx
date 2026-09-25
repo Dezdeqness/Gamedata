@@ -3,6 +3,10 @@ import { renderWithTheme, screen } from '@gamedata/test-utils';
 import type { AsyncResult } from '@gamedata/query';
 import { AsyncView } from '../index';
 
+jest.mock('@gamedata/i18n', () => ({
+  useTranslation: () => ({ t: (key: string) => key }),
+}));
+
 function makeResult<T>(over: Partial<AsyncResult<T>>): AsyncResult<T> {
   return {
     data: undefined,
@@ -35,6 +39,16 @@ describe('AsyncView', () => {
       </AsyncView>,
     );
     expect(screen.getByText('boom')).toBeTruthy();
+  });
+
+  it('shows fallback text and a retry action on error without a message', () => {
+    renderWithTheme(
+      <AsyncView result={makeResult<string>({ status: 'error', isError: true })}>
+        {(data) => <Text>{data}</Text>}
+      </AsyncView>,
+    );
+    expect(screen.getByText('common.something_went_wrong')).toBeTruthy();
+    expect(screen.getByText('common.retry')).toBeTruthy();
   });
 
   it('renders children with data', () => {

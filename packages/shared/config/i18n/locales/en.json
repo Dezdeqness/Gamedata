@@ -10,5 +10,9 @@
     "search": "Search",
     "collection": "Collection",
     "profile": "Profile"
+  },
+  "common": {
+    "retry": "Retry",
+    "something_went_wrong": "Something went wrong"
   }
 }

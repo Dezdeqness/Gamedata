@@ -1,0 +1,19 @@
+{
+  "name": "@gamedata/games",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@gamedata/async-view": "workspace:*",
+    "@gamedata/game": "workspace:*",
+    "@gamedata/game-search": "workspace:*",
+    "@gamedata/query": "workspace:*",
+    "@gamedata/text": "workspace:*",
+    "@gamedata/theme": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

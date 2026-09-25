@@ -560,6 +560,9 @@ importers:
 
   packages/shared/ui/async-view:
     dependencies:
+      '@gamedata/i18n':
+        specifier: workspace:*
+        version: link:../../config/i18n
       '@gamedata/query':
         specifier: workspace:*
         version: link:../../lib/query
