@@ -6,6 +6,7 @@
   "types": "src/index.ts",
   "dependencies": {
     "@gamedata/core": "workspace:*",
+    "@gamedata/platform": "workspace:*",
     "@gamedata/store": "workspace:*",
     "zustand": "^5.0.15"
   },

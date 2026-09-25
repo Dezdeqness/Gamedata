@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { createPersistStorage } from '@gamedata/store';
+import { createStorage } from '@gamedata/platform';
 import type { KeyValueStorage } from '@gamedata/core';
 import type { SettingsState, PersistedSettings } from './types';
 
@@ -24,3 +25,5 @@ export function createSettingsStore(storage: KeyValueStorage) {
     ),
   );
 }
+
+export const useSettings = createSettingsStore(createStorage());

@@ -1,7 +1,6 @@
 packages:
   - 'apps/*'
-  - 'packages/*'
-  - 'packages/ui/*'
+  - 'packages/**'
 allowBuilds:
   '@parcel/watcher': false
   esbuild: true

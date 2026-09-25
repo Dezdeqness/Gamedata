@@ -11,6 +11,7 @@
     "isolatedModules": true,
     "noEmit": true,
     "paths": {
+      "@gamedata/api": ["./packages/api/src/index.ts"],
       "@gamedata/tokens": ["./packages/tokens/src/index.ts"],
       "@gamedata/core": ["./packages/core/src/index.ts"],
       "@gamedata/platform": ["./packages/platform/src/index.ts"],
