@@ -3,6 +3,7 @@ const tseslint = require('typescript-eslint');
 const expoFlat = require('eslint-config-expo/flat');
 const prettier = require('eslint-config-prettier');
 const boundaries = require('eslint-plugin-boundaries');
+const reactHooks = require('eslint-plugin-react-hooks');
 
 const fsdLayers = ['app', 'pages', 'widgets', 'features', 'entities'];
 const lowerLayers = (type) => fsdLayers.slice(fsdLayers.indexOf(type) + 1);
@@ -38,7 +39,6 @@ module.exports = tseslint.config(
     ],
     plugins: { boundaries },
     settings: {
-      // Резолвим @gamedata/* через tsconfig paths, чтобы классифицировать слой.
       'import/resolver': { typescript: { project: './tsconfig.json' } },
       'boundaries/elements': fsdLayers.map((type) => ({
         type,
@@ -58,7 +58,14 @@ module.exports = tseslint.config(
       ],
     },
   },
-  // Конфиг-файлы монорепо — CommonJS (require / module.exports)
+  {
+    files: ['packages/**/*.{ts,tsx}'],
+    ignores: ['packages/**/__tests__/**'],
+    plugins: { 'react-hooks': reactHooks },
+    rules: {
+      'react-hooks/exhaustive-deps': ['warn', { additionalHooks: '(useAsyncData)' }],
+    },
+  },
   {
     files: ['**/*.config.{js,cjs}', 'eslint.config.js'],
     languageOptions: { sourceType: 'commonjs' },

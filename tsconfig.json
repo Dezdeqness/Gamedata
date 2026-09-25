@@ -33,7 +33,7 @@
   "include": [
     "packages/**/src",
     "apps/mobile/app",
-    "apps/mobile/stores.ts",
+    "apps/mobile/src",
     "node_modules/.pnpm/@types+jest@30.0.0/node_modules/@types/jest/index.d.ts"
   ]
 }
