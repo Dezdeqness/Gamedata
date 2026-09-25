@@ -285,16 +285,16 @@ importers:
         version: link:../../packages/pages/home
       '@gamedata/i18n':
         specifier: workspace:*
-        version: link:../../packages/i18n
+        version: link:../../packages/shared/config/i18n
       '@gamedata/platform':
         specifier: workspace:*
-        version: link:../../packages/platform
+        version: link:../../packages/shared/lib/platform
       '@gamedata/settings':
         specifier: workspace:*
         version: link:../../packages/entities/settings
       '@gamedata/theme':
         specifier: workspace:*
-        version: link:../../packages/ui/theme
+        version: link:../../packages/shared/ui/theme
       expo:
         specifier: ~57.0.23
         version: 57.0.23(ad1a834de6781a7ba2e8dfccc79913a4)
@@ -342,35 +342,23 @@ importers:
         specifier: ~6.0.3
         version: 6.0.3
 
-  packages/api:
-    dependencies:
-      swagger-typescript-api:
-        specifier: ^13.13.0
-        version: 13.13.0(react@19.2.3)
-    devDependencies:
-      dotenv:
-        specifier: ^17.2.3
-        version: 17.4.2
-
-  packages/core: {}
-
   packages/entities/game:
     dependencies:
       '@gamedata/api':
         specifier: workspace:*
-        version: link:../../api
+        version: link:../../shared/api
       '@gamedata/card':
         specifier: workspace:*
-        version: link:../../ui/card
+        version: link:../../shared/ui/card
       '@gamedata/icon':
         specifier: workspace:*
-        version: link:../../ui/icon
+        version: link:../../shared/ui/icon
       '@gamedata/text':
         specifier: workspace:*
-        version: link:../../ui/text
+        version: link:../../shared/ui/text
       '@gamedata/theme':
         specifier: workspace:*
-        version: link:../../ui/theme
+        version: link:../../shared/ui/theme
       react:
         specifier: '*'
         version: 19.2.3
@@ -382,13 +370,13 @@ importers:
     dependencies:
       '@gamedata/core':
         specifier: workspace:*
-        version: link:../../core
+        version: link:../../shared/lib/core
       '@gamedata/platform':
         specifier: workspace:*
-        version: link:../../platform
+        version: link:../../shared/lib/platform
       '@gamedata/store':
         specifier: workspace:*
-        version: link:../../store
+        version: link:../../shared/lib/store
       react:
         specifier: '*'
         version: 19.2.3
@@ -400,7 +388,7 @@ importers:
     dependencies:
       '@gamedata/input':
         specifier: workspace:*
-        version: link:../../ui/input
+        version: link:../../shared/ui/input
       react:
         specifier: '*'
         version: 19.2.3
@@ -412,13 +400,13 @@ importers:
     dependencies:
       '@gamedata/button':
         specifier: workspace:*
-        version: link:../../ui/button
+        version: link:../../shared/ui/button
       '@gamedata/settings':
         specifier: workspace:*
         version: link:../../entities/settings
       '@gamedata/theme':
         specifier: workspace:*
-        version: link:../../ui/theme
+        version: link:../../shared/ui/theme
       react:
         specifier: '*'
         version: 19.2.3
@@ -426,20 +414,11 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/i18n:
-    dependencies:
-      i18next:
-        specifier: ^26.4.2
-        version: 26.4.2(typescript@6.0.3)
-      react-i18next:
-        specifier: ^17.0.14
-        version: 17.0.14(i18next@26.4.2(typescript@6.0.3))(react-dom@19.3.0(react@19.2.3))(react-native@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)(typescript@6.0.3)
-
   packages/pages/games:
     dependencies:
       '@gamedata/async-view':
         specifier: workspace:*
-        version: link:../../ui/async-view
+        version: link:../../shared/ui/async-view
       '@gamedata/game':
         specifier: workspace:*
         version: link:../../entities/game
@@ -448,13 +427,13 @@ importers:
         version: link:../../features/game-search
       '@gamedata/query':
         specifier: workspace:*
-        version: link:../../query
+        version: link:../../shared/lib/query
       '@gamedata/text':
         specifier: workspace:*
-        version: link:../../ui/text
+        version: link:../../shared/ui/text
       '@gamedata/theme':
         specifier: workspace:*
-        version: link:../../ui/theme
+        version: link:../../shared/ui/theme
       react:
         specifier: '*'
         version: 19.2.3
@@ -466,37 +445,37 @@ importers:
     dependencies:
       '@gamedata/button':
         specifier: workspace:*
-        version: link:../../ui/button
+        version: link:../../shared/ui/button
       '@gamedata/card':
         specifier: workspace:*
-        version: link:../../ui/card
+        version: link:../../shared/ui/card
       '@gamedata/i18n':
         specifier: workspace:*
-        version: link:../../i18n
+        version: link:../../shared/config/i18n
       '@gamedata/icon':
         specifier: workspace:*
-        version: link:../../ui/icon
+        version: link:../../shared/ui/icon
       '@gamedata/icon-button':
         specifier: workspace:*
-        version: link:../../ui/icon-button
+        version: link:../../shared/ui/icon-button
       '@gamedata/input':
         specifier: workspace:*
-        version: link:../../ui/input
+        version: link:../../shared/ui/input
       '@gamedata/label':
         specifier: workspace:*
-        version: link:../../ui/label
+        version: link:../../shared/ui/label
       '@gamedata/text':
         specifier: workspace:*
-        version: link:../../ui/text
+        version: link:../../shared/ui/text
       '@gamedata/theme':
         specifier: workspace:*
-        version: link:../../ui/theme
+        version: link:../../shared/ui/theme
       '@gamedata/theme-switch':
         specifier: workspace:*
         version: link:../../features/theme-switch
       '@gamedata/tile':
         specifier: workspace:*
-        version: link:../../ui/tile
+        version: link:../../shared/ui/tile
       expo-router:
         specifier: '*'
         version: 57.0.21(698cd5605e254e46bdb3b06abc8733b0)
@@ -507,7 +486,30 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/platform:
+  packages/shared/api:
+    dependencies:
+      swagger-typescript-api:
+        specifier: ^13.13.0
+        version: 13.13.0(react@19.2.3)
+    devDependencies:
+      dotenv:
+        specifier: ^17.2.3
+        version: 17.4.2
+
+  packages/shared/config/i18n:
+    dependencies:
+      i18next:
+        specifier: ^26.4.2
+        version: 26.4.2(typescript@6.0.3)
+      react-i18next:
+        specifier: ^17.0.14
+        version: 17.0.14(i18next@26.4.2(typescript@6.0.3))(react-dom@19.3.0(react@19.2.3))(react-native@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)(typescript@6.0.3)
+
+  packages/shared/config/tokens: {}
+
+  packages/shared/lib/core: {}
+
+  packages/shared/lib/platform:
     dependencies:
       '@gamedata/core':
         specifier: workspace:*
@@ -520,13 +522,13 @@ importers:
         specifier: ~57.0.2
         version: 57.0.2(expo@57.0.23)(react@19.2.3)
 
-  packages/query:
+  packages/shared/lib/query:
     dependencies:
       react:
         specifier: '*'
         version: 19.2.3
 
-  packages/store:
+  packages/shared/lib/store:
     dependencies:
       '@gamedata/core':
         specifier: workspace:*
@@ -538,14 +540,14 @@ importers:
         specifier: ^5.0.15
         version: 5.0.15(@types/react@19.2.18)(react@19.2.3)(use-sync-external-store@1.7.0(react@19.2.3))
 
-  packages/test-utils:
+  packages/shared/lib/test-utils:
     dependencies:
       '@gamedata/theme':
         specifier: workspace:*
-        version: link:../ui/theme
+        version: link:../../ui/theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../tokens
+        version: link:../../config/tokens
       '@testing-library/react-native':
         specifier: '*'
         version: 13.3.3(jest@30.5.2(@types/node@26.5.1)(supports-color@8.1.1))(react-native@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1))(react-test-renderer@19.2.3(react@19.2.3))(react@19.2.3)
@@ -556,13 +558,11 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/tokens: {}
-
-  packages/ui/async-view:
+  packages/shared/ui/async-view:
     dependencies:
       '@gamedata/query':
         specifier: workspace:*
-        version: link:../../query
+        version: link:../../lib/query
       '@gamedata/text':
         specifier: workspace:*
         version: link:../text
@@ -576,7 +576,7 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/button:
+  packages/shared/ui/button:
     dependencies:
       '@gamedata/icon':
         specifier: workspace:*
@@ -589,7 +589,7 @@ importers:
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -597,14 +597,14 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/card:
+  packages/shared/ui/card:
     dependencies:
       '@gamedata/theme':
         specifier: workspace:*
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -612,7 +612,7 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/icon:
+  packages/shared/ui/icon:
     dependencies:
       '@expo/vector-icons':
         specifier: '*'
@@ -622,7 +622,7 @@ importers:
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -630,7 +630,7 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/icon-button:
+  packages/shared/ui/icon-button:
     dependencies:
       '@gamedata/icon':
         specifier: workspace:*
@@ -640,7 +640,7 @@ importers:
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -648,14 +648,14 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/input:
+  packages/shared/ui/input:
     dependencies:
       '@gamedata/theme':
         specifier: workspace:*
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -663,7 +663,7 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/label:
+  packages/shared/ui/label:
     dependencies:
       '@gamedata/text':
         specifier: workspace:*
@@ -675,14 +675,14 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/text:
+  packages/shared/ui/text:
     dependencies:
       '@gamedata/theme':
         specifier: workspace:*
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -690,11 +690,11 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/theme:
+  packages/shared/ui/theme:
     dependencies:
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3
@@ -702,7 +702,7 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
-  packages/ui/tile:
+  packages/shared/ui/tile:
     dependencies:
       '@gamedata/icon':
         specifier: workspace:*
@@ -715,7 +715,7 @@ importers:
         version: link:../theme
       '@gamedata/tokens':
         specifier: workspace:*
-        version: link:../../tokens
+        version: link:../../config/tokens
       react:
         specifier: '*'
         version: 19.2.3

@@ -6,4 +6,4 @@ apps/*/ios
 apps/*/android
 pnpm-lock.yaml
 apps/*/expo-env.d.ts
-packages/*/src/generated
+packages/**/src/generated
