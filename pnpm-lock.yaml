@@ -425,6 +425,9 @@ importers:
       '@gamedata/game-search':
         specifier: workspace:*
         version: link:../../features/game-search
+      '@gamedata/i18n':
+        specifier: workspace:*
+        version: link:../../shared/config/i18n
       '@gamedata/query':
         specifier: workspace:*
         version: link:../../shared/lib/query

@@ -13,6 +13,7 @@
   },
   "common": {
     "retry": "Retry",
-    "something_went_wrong": "Something went wrong"
+    "something_went_wrong": "Something went wrong",
+    "no_results": "Nothing to show"
   }
 }

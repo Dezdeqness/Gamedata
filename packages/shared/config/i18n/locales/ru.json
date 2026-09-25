@@ -14,6 +14,7 @@
   },
   "common": {
     "retry": "Повторить",
-    "something_went_wrong": "Что-то пошло не так"
+    "something_went_wrong": "Что-то пошло не так",
+    "no_results": "Ничего не найдено"
   }
 }

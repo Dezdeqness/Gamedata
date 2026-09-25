@@ -10,7 +10,8 @@
     "@gamedata/game-search": "workspace:*",
     "@gamedata/query": "workspace:*",
     "@gamedata/text": "workspace:*",
-    "@gamedata/theme": "workspace:*"
+    "@gamedata/theme": "workspace:*",
+    "@gamedata/i18n": "workspace:*"
   },
   "peerDependencies": {
     "react": "*",
