@@ -8,6 +8,7 @@
     "@gamedata/api": "workspace:*",
     "@gamedata/card": "workspace:*",
     "@gamedata/icon": "workspace:*",
+    "@gamedata/platform": "workspace:*",
     "@gamedata/text": "workspace:*",
     "@gamedata/theme": "workspace:*"
   },
