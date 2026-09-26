@@ -9,6 +9,8 @@
     }
   },
   "tabs": {
+    "home": "Home",
+    "games": "Games",
     "discover": "Discover",
     "search": "Search",
     "collection": "Collection",

@@ -1,5 +1,5 @@
 import { createContext, useContext, type ReactNode } from 'react';
-import { useColorScheme } from 'react-native';
+import { useColorScheme, type ColorValue } from 'react-native';
 import { lightTheme, resolveTheme, type Theme, type ColorScheme } from '@gamedata/tokens';
 
 const ThemeContext = createContext<Theme>(lightTheme);
@@ -20,7 +20,7 @@ export const useTheme = (): Theme => useContext(ThemeContext);
 
 export type ColorRole = 'primary' | 'secondary' | 'muted' | 'accent' | 'inverse';
 
-export function resolveColor(theme: Theme, color: ColorRole | (string & {})): string {
+export function resolveColor(theme: Theme, color: ColorRole | ColorValue): ColorValue {
   switch (color) {
     case 'primary':
       return theme.colorTextPrimary;
