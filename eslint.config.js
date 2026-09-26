@@ -63,7 +63,10 @@ module.exports = tseslint.config(
     ignores: ['packages/**/__tests__/**'],
     plugins: { 'react-hooks': reactHooks },
     rules: {
-      'react-hooks/exhaustive-deps': ['warn', { additionalHooks: '(useAsyncData)' }],
+      'react-hooks/exhaustive-deps': [
+        'warn',
+        { additionalHooks: '(useAsyncData|usePaginatedData)' },
+      ],
     },
   },
   {

@@ -3,7 +3,10 @@
   "games": {
     "title": "Discover",
     "count_one": "{{count}} game",
-    "count_other": "{{count}} games"
+    "count_other": "{{count}} games",
+    "search": {
+      "hint": "Search"
+    }
   },
   "tabs": {
     "discover": "Discover",

@@ -4,7 +4,10 @@
     "title": "Открывай",
     "count_one": "{{count}} игра",
     "count_few": "{{count}} игры",
-    "count_many": "{{count}} игр"
+    "count_many": "{{count}} игр",
+    "search": {
+      "hint": "Поиск"
+    }
   },
   "tabs": {
     "discover": "Открывай",

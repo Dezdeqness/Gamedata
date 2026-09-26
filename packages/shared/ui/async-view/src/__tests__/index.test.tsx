@@ -1,76 +1,58 @@
 import { ActivityIndicator, Text } from 'react-native';
 import { renderWithTheme, screen } from '@gamedata/test-utils';
-import type { AsyncResult } from '@gamedata/query';
 import { AsyncView } from '../index';
 
 jest.mock('@gamedata/i18n', () => ({
   useTranslation: () => ({ t: (key: string) => key }),
 }));
 
-function makeResult<T>(over: Partial<AsyncResult<T>>): AsyncResult<T> {
-  return {
-    data: undefined,
-    error: undefined,
-    status: 'idle',
-    isLoading: false,
-    isSuccess: false,
-    isError: false,
-    refetch: jest.fn(),
-    ...over,
-  };
-}
-
 describe('AsyncView', () => {
-  it('shows a spinner while loading without data', () => {
+  it('shows a spinner while loading with no content', () => {
     renderWithTheme(
-      <AsyncView result={makeResult<string>({ status: 'loading', isLoading: true })}>
-        {(data) => <Text>{data}</Text>}
+      <AsyncView status="loading" empty>
+        <Text>content</Text>
       </AsyncView>,
     );
     expect(screen.UNSAFE_getByType(ActivityIndicator)).toBeTruthy();
+    expect(screen.queryByText('content')).toBeNull();
   });
 
-  it('shows the error message on error without data', () => {
+  it('shows the error message and a retry action when empty on error', () => {
+    const onRetry = jest.fn();
     renderWithTheme(
-      <AsyncView
-        result={makeResult<string>({ status: 'error', isError: true, error: new Error('boom') })}
-      >
-        {(data) => <Text>{data}</Text>}
+      <AsyncView status="error" empty error={new Error('boom')} onRetry={onRetry}>
+        <Text>content</Text>
       </AsyncView>,
     );
     expect(screen.getByText('boom')).toBeTruthy();
-  });
-
-  it('shows fallback text and a retry action on error without a message', () => {
-    renderWithTheme(
-      <AsyncView result={makeResult<string>({ status: 'error', isError: true })}>
-        {(data) => <Text>{data}</Text>}
-      </AsyncView>,
-    );
-    expect(screen.getByText('common.something_went_wrong')).toBeTruthy();
     expect(screen.getByText('common.retry')).toBeTruthy();
   });
 
-  it('renders children with data', () => {
+  it('falls back to a generic message when the error has none', () => {
     renderWithTheme(
-      <AsyncView
-        result={makeResult({ status: 'success', isSuccess: true, data: 'Modern Warfare (2009)' })}
-      >
-        {(data) => <Text>{data}</Text>}
+      <AsyncView status="error" empty error={undefined}>
+        <Text>content</Text>
       </AsyncView>,
     );
-    expect(screen.getByText('Modern Warfare (2009)')).toBeTruthy();
+    expect(screen.getByText('common.something_went_wrong')).toBeTruthy();
   });
 
-  it('keeps children when data is present during a reload (stale-while-revalidate)', () => {
+  it('renders children when there is content', () => {
     renderWithTheme(
-      <AsyncView
-        result={makeResult({ status: 'loading', isLoading: true, data: 'Modern Warfare (2009)' })}
-      >
-        {(data) => <Text>{data}</Text>}
+      <AsyncView status="success" empty={false}>
+        <Text>content</Text>
       </AsyncView>,
     );
-    expect(screen.getByText('Modern Warfare (2009)')).toBeTruthy();
+    expect(screen.getByText('content')).toBeTruthy();
+  });
+
+  it('renders children during a reload when content is present (stale-while-revalidate)', () => {
+    renderWithTheme(
+      <AsyncView status="loading" empty={false}>
+        <Text>content</Text>
+      </AsyncView>,
+    );
+    expect(screen.getByText('content')).toBeTruthy();
     expect(screen.UNSAFE_queryByType(ActivityIndicator)).toBeNull();
   });
 });

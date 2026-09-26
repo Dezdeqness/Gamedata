@@ -5,6 +5,7 @@
   "main": "src/index.tsx",
   "types": "src/index.tsx",
   "dependencies": {
+    "@gamedata/button": "workspace:*",
     "@gamedata/i18n": "workspace:*",
     "@gamedata/query": "workspace:*",
     "@gamedata/text": "workspace:*",
