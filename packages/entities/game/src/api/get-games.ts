@@ -1,5 +1,6 @@
-import { rawgClient, type Game } from '@gamedata/api';
+import { rawgClient } from '@gamedata/api';
 import type { GameEntity } from '../model/game';
+import { mapGameEntity } from '../lib/map-game';
 
 export interface GetGamesQuery {
   search?: string;
@@ -22,19 +23,8 @@ export async function getGames(
     { signal },
   );
   return {
-    results: (data.results ?? []).map(toEntity),
+    results: (data.results ?? []).map(mapGameEntity),
     next: data.next ?? null,
     count: data.count,
-  };
-}
-
-function toEntity(game: Game): GameEntity {
-  return {
-    id: game.id ?? 0,
-    name: game.name ?? 'Untitled',
-    backgroundImage: game.background_image ?? null,
-    rating: game.rating ?? 0,
-    released: game.released ?? null,
-    metacritic: game.metacritic ?? null,
   };
 }

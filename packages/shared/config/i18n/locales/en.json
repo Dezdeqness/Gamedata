@@ -8,6 +8,12 @@
       "hint": "Search"
     }
   },
+  "game": {
+    "screenshots": "Screenshots",
+    "videos": "Videos",
+    "series": "Same series",
+    "dlc": "DLC & add-ons"
+  },
   "tabs": {
     "home": "Home",
     "games": "Games",

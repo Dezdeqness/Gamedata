@@ -1,5 +1,10 @@
 export type { GameEntity } from './model/game';
+export type { GameDetails } from './model/game-details';
+export type { Screenshot, GameMovie } from './model/game-media';
 export { getGames, type GetGamesQuery, type GamesPage } from './api/get-games';
+export { getGame } from './api/get-game';
+export { getGameScreenshots, getGameMovies } from './api/get-game-media';
+export { getGameSeries, getGameAdditions } from './api/get-related-games';
 export { loadGamesPage, type GamesPageChunk } from './api/load-games-page';
 export { formatGameMeta } from './lib/format-game-meta';
 export { GameCard } from './ui/game-card';
