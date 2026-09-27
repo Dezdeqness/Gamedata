@@ -277,6 +277,9 @@ importers:
       '@expo-google-fonts/ibm-plex-sans':
         specifier: ^0.4.1
         version: 0.4.1
+      '@gamedata/game-details':
+        specifier: workspace:*
+        version: link:../../packages/pages/game-details
       '@gamedata/games':
         specifier: workspace:*
         version: link:../../packages/pages/games
@@ -426,6 +429,42 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
+  packages/pages/game-details:
+    dependencies:
+      '@gamedata/async-view':
+        specifier: workspace:*
+        version: link:../../shared/ui/async-view
+      '@gamedata/game':
+        specifier: workspace:*
+        version: link:../../entities/game
+      '@gamedata/i18n':
+        specifier: workspace:*
+        version: link:../../shared/config/i18n
+      '@gamedata/icon':
+        specifier: workspace:*
+        version: link:../../shared/ui/icon
+      '@gamedata/icon-button':
+        specifier: workspace:*
+        version: link:../../shared/ui/icon-button
+      '@gamedata/query':
+        specifier: workspace:*
+        version: link:../../shared/lib/query
+      '@gamedata/text':
+        specifier: workspace:*
+        version: link:../../shared/ui/text
+      '@gamedata/theme':
+        specifier: workspace:*
+        version: link:../../shared/ui/theme
+      expo-router:
+        specifier: '*'
+        version: 57.0.21(698cd5605e254e46bdb3b06abc8733b0)
+      react:
+        specifier: '*'
+        version: 19.2.3
+      react-native:
+        specifier: '*'
+        version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
+
   packages/pages/games:
     dependencies:
       '@gamedata/async-view':
@@ -449,6 +488,9 @@ importers:
       '@gamedata/theme':
         specifier: workspace:*
         version: link:../../shared/ui/theme
+      expo-router:
+        specifier: '*'
+        version: 57.0.21(698cd5605e254e46bdb3b06abc8733b0)
       react:
         specifier: '*'
         version: 19.2.3

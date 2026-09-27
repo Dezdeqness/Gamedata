@@ -1,0 +1,22 @@
+{
+  "name": "@gamedata/game-details",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@gamedata/async-view": "workspace:*",
+    "@gamedata/game": "workspace:*",
+    "@gamedata/icon": "workspace:*",
+    "@gamedata/icon-button": "workspace:*",
+    "@gamedata/i18n": "workspace:*",
+    "@gamedata/query": "workspace:*",
+    "@gamedata/text": "workspace:*",
+    "@gamedata/theme": "workspace:*"
+  },
+  "peerDependencies": {
+    "expo-router": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

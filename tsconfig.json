@@ -34,7 +34,8 @@
       "@gamedata/game-search": ["./packages/features/game-search/src/index.ts"],
       "@gamedata/theme-switch": ["./packages/features/theme-switch/src/index.ts"],
       "@gamedata/home": ["./packages/pages/home/src/index.ts"],
-      "@gamedata/games": ["./packages/pages/games/src/index.ts"]
+      "@gamedata/games": ["./packages/pages/games/src/index.ts"],
+      "@gamedata/game-details": ["./packages/pages/game-details/src/index.ts"]
     }
   },
   "include": [

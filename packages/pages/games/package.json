@@ -14,6 +14,7 @@
     "@gamedata/i18n": "workspace:*"
   },
   "peerDependencies": {
+    "expo-router": "*",
     "react": "*",
     "react-native": "*"
   }
