@@ -12,4 +12,5 @@ export interface TextProps extends RNTextProps {
   weight?: FontWeight;
   italic?: boolean;
   underline?: boolean;
+  numberOfLines?: number;
 }

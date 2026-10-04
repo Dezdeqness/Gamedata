@@ -4,6 +4,7 @@ import { useAsyncData } from '@gamedata/query';
 import { AsyncSection } from '@gamedata/horizontal-section';
 
 const CARD_WIDTH = 260;
+const ROW_MIN_HEIGHT = 236;
 
 interface GameRowProps {
   title: string;
@@ -18,7 +19,7 @@ export function GameRow({ title, query, onPress }: GameRowProps) {
   );
 
   return (
-    <AsyncSection title={title} result={result}>
+    <AsyncSection title={title} result={result} minHeight={ROW_MIN_HEIGHT}>
       {(games) =>
         games.map((game) => (
           <View key={game.id} style={{ width: CARD_WIDTH }}>

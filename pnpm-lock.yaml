@@ -437,6 +437,9 @@ importers:
       '@gamedata/game':
         specifier: workspace:*
         version: link:../../entities/game
+      '@gamedata/horizontal-section':
+        specifier: workspace:*
+        version: link:../../shared/ui/horizontal-section
       '@gamedata/i18n':
         specifier: workspace:*
         version: link:../../shared/config/i18n
@@ -500,6 +503,9 @@ importers:
 
   packages/pages/home:
     dependencies:
+      '@gamedata/game-row':
+        specifier: workspace:*
+        version: link:../../widgets/game-row
       '@gamedata/i18n':
         specifier: workspace:*
         version: link:../../shared/config/i18n

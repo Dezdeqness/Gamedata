@@ -14,6 +14,7 @@ export function Text({
   weight,
   italic,
   underline,
+  numberOfLines,
   style,
   ...rest
 }: TextProps) {
@@ -28,5 +29,11 @@ export function Text({
     ...(italic && { fontStyle: 'italic' }),
     ...(underline && { textDecorationLine: 'underline' }),
   };
-  return <RNText style={[localStyle[variant], override, style]} {...rest} />;
+  return (
+    <RNText
+      numberOfLines={numberOfLines}
+      style={[localStyle[variant], override, style]}
+      {...rest}
+    />
+  );
 }

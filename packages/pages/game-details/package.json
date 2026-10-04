@@ -12,7 +12,8 @@
     "@gamedata/i18n": "workspace:*",
     "@gamedata/query": "workspace:*",
     "@gamedata/text": "workspace:*",
-    "@gamedata/theme": "workspace:*"
+    "@gamedata/theme": "workspace:*",
+    "@gamedata/horizontal-section": "workspace:*"
   },
   "peerDependencies": {
     "expo-router": "*",

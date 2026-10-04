@@ -1,24 +1,36 @@
-import { View } from 'react-native';
+import { ScrollView } from 'react-native';
 import { useTheme } from '@gamedata/theme';
-import { Text } from '@gamedata/text';
 import { useTranslation } from '@gamedata/i18n';
+import { useRouter } from 'expo-router';
+import { GameRow } from '@gamedata/game-row';
+
+const HOME_SECTIONS = [
+  { titleKey: 'home.trending', query: { ordering: '-added' } },
+  { titleKey: 'home.top_rated', query: { ordering: '-metacritic' } },
+  { titleKey: 'home.popular', query: { ordering: '-rating' } },
+] as const;
 
 export function HomePage() {
   const theme = useTheme();
+  const router = useRouter();
   const { t } = useTranslation();
 
   return (
-    <View
+    <ScrollView
       style={{
         flex: 1,
         backgroundColor: theme.colorBackground,
-        justifyContent: 'center',
-        alignItems: 'center',
       }}
+      contentContainerStyle={{ paddingVertical: theme.spacingLg }}
     >
-      <Text variant="h1" color="primary">
-        {t('tabs.home')}
-      </Text>
-    </View>
+      {HOME_SECTIONS.map((section) => (
+        <GameRow
+          key={section.titleKey}
+          title={t(section.titleKey)}
+          query={section.query}
+          onPress={(id) => router.push({ pathname: '/games/[id]', params: { id } })}
+        />
+      ))}
+    </ScrollView>
   );
 }

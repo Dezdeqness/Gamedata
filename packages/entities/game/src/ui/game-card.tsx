@@ -11,16 +11,22 @@ interface GameCardProps {
   onPress?: () => void;
 }
 
+const sharedStyle = { height: 160, width: '100%' } as const;
+
 export function GameCard({ game, onPress }: GameCardProps) {
   const theme = useTheme();
 
   const content = (
     <Card variant="elevated" padding={0} style={{ overflow: 'hidden' }}>
       {game.backgroundImage ? (
-        <Image source={{ uri: game.backgroundImage }} style={{ height: 160, width: '100%' }} />
-      ) : null}
+        <Image source={{ uri: game.backgroundImage }} style={sharedStyle} />
+      ) : (
+        <View style={sharedStyle} />
+      )}
       <View style={{ padding: theme.spacingLg, gap: theme.spacingXs }}>
-        <Text variant="h3">{game.name}</Text>
+        <Text variant="h3" numberOfLines={1}>
+          {game.name}
+        </Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: theme.spacingXs }}>
           <Icon name="star" size="sm" color={theme.colorStar} />
           <Text variant="caption" color="secondary">

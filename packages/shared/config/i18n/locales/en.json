@@ -14,6 +14,11 @@
     "series": "Same series",
     "dlc": "DLC & add-ons"
   },
+  "home": {
+    "trending": "Trending",
+    "top_rated": "Top rated",
+    "popular": "Popular"
+  },
   "tabs": {
     "home": "Home",
     "games": "Games",

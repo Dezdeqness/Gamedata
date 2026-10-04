@@ -1,23 +1,26 @@
 import { Text } from 'react-native';
 import { renderWithTheme, screen } from '@gamedata/test-utils';
-import { HorizontalSection } from '../index';
+import { Section, ScrollRow } from '../index';
 
-describe('HorizontalSection', () => {
-  it('renders the title', () => {
+describe('Section', () => {
+  it('renders the title and arbitrary content', () => {
     renderWithTheme(
-      <HorizontalSection title="Screenshots">
-        <Text>item</Text>
-      </HorizontalSection>,
+      <Section title="Screenshots">
+        <Text>content</Text>
+      </Section>,
     );
     expect(screen.getByText('Screenshots')).toBeTruthy();
+    expect(screen.getByText('content')).toBeTruthy();
   });
+});
 
+describe('ScrollRow', () => {
   it('renders its children', () => {
     renderWithTheme(
-      <HorizontalSection title="Screenshots">
+      <ScrollRow>
         <Text>A</Text>
         <Text>B</Text>
-      </HorizontalSection>,
+      </ScrollRow>,
     );
     expect(screen.getByText('A')).toBeTruthy();
     expect(screen.getByText('B')).toBeTruthy();

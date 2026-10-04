@@ -7,6 +7,7 @@
   "dependencies": {
     "@gamedata/i18n": "workspace:*",
     "@gamedata/text": "workspace:*",
+    "@gamedata/game-row": "workspace:*",
     "@gamedata/theme": "workspace:*"
   },
   "peerDependencies": {
