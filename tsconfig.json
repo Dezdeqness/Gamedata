@@ -29,6 +29,7 @@
       "@gamedata/tile": ["./packages/shared/ui/tile/src/index.tsx"],
       "@gamedata/async-view": ["./packages/shared/ui/async-view/src/index.tsx"],
       "@gamedata/query": ["./packages/shared/lib/query/src/index.ts"],
+      "@gamedata/date": ["./packages/shared/lib/date/src/index.ts"],
       "@gamedata/game": ["./packages/entities/game/src/index.ts"],
       "@gamedata/settings": ["./packages/entities/settings/src/index.ts"],
       "@gamedata/game-search": ["./packages/features/game-search/src/index.ts"],

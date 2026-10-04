@@ -19,6 +19,9 @@ export interface GetGamesQuery {
   page?: number;
   pageSize?: number;
   ordering?: GameOrdering;
+  dates?: string;
+  metacritic?: string;
+  excludeAdditions?: boolean;
 }
 
 export interface GamesPage {
@@ -28,11 +31,27 @@ export interface GamesPage {
 }
 
 export async function getGames(
-  { search, page = 1, pageSize = 20, ordering }: GetGamesQuery = {},
+  {
+    search,
+    page = 1,
+    pageSize = 20,
+    ordering,
+    dates,
+    metacritic,
+    excludeAdditions,
+  }: GetGamesQuery = {},
   signal?: AbortSignal,
 ): Promise<GamesPage> {
   const { data } = await rawgClient.games.gamesList(
-    { search, page, page_size: pageSize, ordering },
+    {
+      search,
+      page,
+      page_size: pageSize,
+      ordering,
+      dates,
+      metacritic,
+      exclude_additions: excludeAdditions,
+    },
     { signal },
   );
   return {

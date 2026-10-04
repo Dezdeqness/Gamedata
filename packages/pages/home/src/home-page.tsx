@@ -2,12 +2,19 @@ import { ScrollView } from 'react-native';
 import { useTheme } from '@gamedata/theme';
 import { useTranslation } from '@gamedata/i18n';
 import { useRouter } from 'expo-router';
+import { lastDays } from '@gamedata/date';
 import { GameRow } from '@gamedata/game-row';
 
 const HOME_SECTIONS = [
-  { titleKey: 'home.trending', query: { ordering: '-added' } },
-  { titleKey: 'home.top_rated', query: { ordering: '-metacritic' } },
-  { titleKey: 'home.popular', query: { ordering: '-rating' } },
+  {
+    titleKey: 'home.trending',
+    query: { ordering: '-added', dates: lastDays(60), excludeAdditions: true },
+  },
+  {
+    titleKey: 'home.top_rated',
+    query: { ordering: '-metacritic', metacritic: '80,95', excludeAdditions: true },
+  },
+  { titleKey: 'home.popular', query: { ordering: '-added', excludeAdditions: true } },
 ] as const;
 
 export function HomePage() {

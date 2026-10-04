@@ -503,6 +503,9 @@ importers:
 
   packages/pages/home:
     dependencies:
+      '@gamedata/date':
+        specifier: workspace:*
+        version: link:../../shared/lib/date
       '@gamedata/game-row':
         specifier: workspace:*
         version: link:../../widgets/game-row
@@ -547,6 +550,8 @@ importers:
   packages/shared/config/tokens: {}
 
   packages/shared/lib/core: {}
+
+  packages/shared/lib/date: {}
 
   packages/shared/lib/platform:
     dependencies:
