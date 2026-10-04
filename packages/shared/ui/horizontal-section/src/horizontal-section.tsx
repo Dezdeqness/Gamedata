@@ -3,7 +3,12 @@ import { ScrollView, View } from 'react-native';
 import { useTheme } from '@gamedata/theme';
 import { Text } from '@gamedata/text';
 
-export function Section({ title, children }: { title: string; children: ReactNode }) {
+export interface HorizontalSectionProps {
+  title: string;
+  children: ReactNode;
+}
+
+export function HorizontalSection({ title, children }: HorizontalSectionProps) {
   const theme = useTheme();
   return (
     <View style={{ gap: theme.spacingSm, paddingBottom: theme.spacingLg }}>

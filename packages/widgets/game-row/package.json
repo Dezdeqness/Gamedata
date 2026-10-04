@@ -1,0 +1,16 @@
+{
+  "name": "@gamedata/game-row",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "@gamedata/game": "workspace:*",
+    "@gamedata/horizontal-section": "workspace:*",
+    "@gamedata/query": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

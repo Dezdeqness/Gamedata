@@ -651,6 +651,30 @@ importers:
         specifier: '*'
         version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
 
+  packages/shared/ui/horizontal-section:
+    dependencies:
+      '@gamedata/button':
+        specifier: workspace:*
+        version: link:../button
+      '@gamedata/i18n':
+        specifier: workspace:*
+        version: link:../../config/i18n
+      '@gamedata/query':
+        specifier: workspace:*
+        version: link:../../lib/query
+      '@gamedata/text':
+        specifier: workspace:*
+        version: link:../text
+      '@gamedata/theme':
+        specifier: workspace:*
+        version: link:../theme
+      react:
+        specifier: '*'
+        version: 19.2.3
+      react-native:
+        specifier: '*'
+        version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
+
   packages/shared/ui/icon:
     dependencies:
       '@expo/vector-icons':
@@ -755,6 +779,24 @@ importers:
       '@gamedata/tokens':
         specifier: workspace:*
         version: link:../../config/tokens
+      react:
+        specifier: '*'
+        version: 19.2.3
+      react-native:
+        specifier: '*'
+        version: 0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.7(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.3)(supports-color@8.1.1)
+
+  packages/widgets/game-row:
+    dependencies:
+      '@gamedata/game':
+        specifier: workspace:*
+        version: link:../../entities/game
+      '@gamedata/horizontal-section':
+        specifier: workspace:*
+        version: link:../../shared/ui/horizontal-section
+      '@gamedata/query':
+        specifier: workspace:*
+        version: link:../../shared/lib/query
       react:
         specifier: '*'
         version: 19.2.3

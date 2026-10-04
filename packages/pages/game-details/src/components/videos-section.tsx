@@ -4,7 +4,7 @@ import { Icon } from '@gamedata/icon';
 import { useTranslation } from '@gamedata/i18n';
 import { useAsyncData } from '@gamedata/query';
 import { getGameMovies } from '@gamedata/game';
-import { Section } from './section';
+import { HorizontalSection } from '@gamedata/horizontal-section';
 
 export function VideosSection({ gameId }: { gameId: number }) {
   const theme = useTheme();
@@ -14,7 +14,7 @@ export function VideosSection({ gameId }: { gameId: number }) {
   if (videos.length === 0) return null;
 
   return (
-    <Section title={t('game.videos')}>
+    <HorizontalSection title={t('game.videos')}>
       {videos.map((movie) => (
         <Pressable
           key={movie.id}
@@ -39,6 +39,6 @@ export function VideosSection({ gameId }: { gameId: number }) {
           </View>
         </Pressable>
       ))}
-    </Section>
+    </HorizontalSection>
   );
 }

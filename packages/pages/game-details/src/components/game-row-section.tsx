@@ -4,7 +4,7 @@ import { useTheme } from '@gamedata/theme';
 import { Text } from '@gamedata/text';
 import { useAsyncData } from '@gamedata/query';
 import type { GameEntity } from '@gamedata/game';
-import { Section } from './section';
+import { HorizontalSection } from '@gamedata/horizontal-section';
 
 interface GameRowSectionProps {
   gameId: number;
@@ -19,7 +19,7 @@ export function GameRowSection({ gameId, title, fetcher }: GameRowSectionProps) 
   if (!data || data.length === 0) return null;
 
   return (
-    <Section title={title}>
+    <HorizontalSection title={title}>
       {data.map((game) => (
         <Pressable
           key={game.id}
@@ -37,6 +37,6 @@ export function GameRowSection({ gameId, title, fetcher }: GameRowSectionProps) 
           </Text>
         </Pressable>
       ))}
-    </Section>
+    </HorizontalSection>
   );
 }

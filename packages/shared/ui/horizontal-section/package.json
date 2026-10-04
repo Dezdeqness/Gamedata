@@ -1,0 +1,18 @@
+{
+  "name": "@gamedata/horizontal-section",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "@gamedata/button": "workspace:*",
+    "@gamedata/i18n": "workspace:*",
+    "@gamedata/query": "workspace:*",
+    "@gamedata/text": "workspace:*",
+    "@gamedata/theme": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}
